@@ -1,0 +1,12 @@
+body {
+    font-family: Arial;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+}
